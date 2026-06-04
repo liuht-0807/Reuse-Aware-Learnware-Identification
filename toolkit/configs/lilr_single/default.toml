@@ -1,0 +1,37 @@
+# Default configuration for LILRSingle.
+
+[base_config.train]
+epochs = 50
+meta_batch_size = 4
+patience = 15
+early_stopping_metric = "NDCG@5"
+grad_clip = 1.0
+lr = 1e-3
+lr_theta = 1e-3
+weight_decay = 1e-4
+
+scheduler_eta_min = 5e-6
+
+[base_config.ranking_loss]
+top_k = 5
+
+[base_config.data]
+dataset = ""
+support_ratio = 0.3
+
+[base_config.model]
+d_main = 64
+d_multiplier = 2
+n_blocks = 2
+dropout0 = 0.1
+dropout1 = 0.1
+normalization = "BatchNorm1d"
+use_residual = true
+
+[base_config.searcher]
+search_num = 5
+gamma = 0.1
+
+[base_config.reuser]
+reuse_mode = "classic_direct"
+use_spec_weights = true

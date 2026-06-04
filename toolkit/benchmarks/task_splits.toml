@@ -1,0 +1,76 @@
+# Fixed task splits used by the default experiments.
+
+[bank]
+meta_test_idx = [3, 5, 1]
+meta_train_idx = [0, 2, 4, 6, 7, 8, 9, 10, 11]
+meta_val_idx = []
+
+["openml__airlines__189354:4"]
+meta_test_idx = [2, 4]
+meta_train_idx = [0, 1, 3, 5, 6]
+meta_val_idx = []
+
+["openml__BNG(credit-a)__146047:[5,6]"]
+meta_test_idx = [18, 36, 52, 60, 45, 64, 25, 23, 38, 61, 42, 12, 30]
+meta_train_idx = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 14, 15, 16, 17, 19, 20, 21, 22, 24, 26, 27, 28, 29, 31, 32, 33, 34, 35, 37, 40, 41, 43, 44, 46, 47, 48, 49, 50, 51, 53, 54, 55, 56, 57, 58, 59, 62, 63, 64]
+meta_val_idx = []
+
+["homesite-insurance:6"]
+meta_test_idx = [8, 6, 16, 5, 17]
+meta_train_idx = [0, 1, 2, 3, 4, 7, 9, 10, 11, 12, 13, 14, 15, 18, 19, 20]
+meta_val_idx = []
+
+["homesite-insurance:12"]
+meta_test_idx = [9, 1]
+meta_train_idx = [0, 2, 3, 4, 5, 6, 7, 8]
+meta_val_idx = []
+
+["openml__adult-census__3953:[6,7]"]
+meta_test_idx = [9, 5, 8]
+meta_train_idx = [0, 1, 2, 3, 4, 6, 7]
+meta_val_idx = []
+
+["openml__Census-Income__168340:4"]
+meta_test_idx = [13, 12, 9, 11]
+meta_train_idx = [0, 1, 2, 3, 4, 5, 6, 7, 8, 10]
+meta_val_idx = []
+
+["HR_Analytics_Job_Change_of_Data_Scientists:6"]
+meta_test_idx = [8, 4]
+meta_train_idx = [0, 1, 2, 3, 5, 6, 7]
+meta_val_idx = []
+
+[pfs_default]
+meta_test_idx = [28, 47, 27, 9, 13, 36, 25, 22, 48, 24, 29]
+meta_train_idx = [0, 1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 14, 15, 16, 17, 18, 19, 20, 21, 23, 26, 30, 31, 32, 33, 34, 35, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 49, 50, 51, 52]
+meta_val_idx = []
+
+[m5_default]
+meta_test_idx = [27, 69, 55, 62, 25, 41, 6, 67, 48, 53, 34, 60, 32, 4]
+meta_train_idx = [0, 1, 2, 3, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 26, 28, 29, 30, 31, 33, 35, 36, 37, 38, 39, 40, 42, 43, 44, 45, 46, 47, 49, 50, 51, 52, 54, 56, 57, 58, 59, 61, 63, 64, 65, 66, 68]
+meta_val_idx = []
+
+["cooking-time:0"]
+meta_test_idx = [4, 1]
+meta_train_idx = [0, 2, 3, 5, 6]
+meta_val_idx = []
+
+["maps-routing:0"]
+meta_test_idx = [7, 0]
+meta_train_idx = [1, 2, 3, 4, 5, 6]
+meta_val_idx = []
+
+["maps-routing:1"]
+meta_test_idx = [7, 0]
+meta_train_idx = [1, 2, 3, 4, 5, 6]
+meta_val_idx = []
+
+["sberbank-housing:3"]
+meta_test_idx = [3, 8, 11]
+meta_train_idx = [0, 1, 2, 4, 5, 6, 7, 9, 10, 12]
+meta_val_idx = []
+
+["avocado_sales:1"]
+meta_test_idx = [2, 3, 7]
+meta_train_idx = [0, 1, 4, 5, 6, 8, 9, 10]
+meta_val_idx = []
